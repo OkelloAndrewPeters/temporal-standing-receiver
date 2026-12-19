@@ -1,0 +1,27 @@
+# Secrets: the Harmonic API key lives here and must never be committed
+.env
+
+# Local databases and run data (evidence is exported and fingerprinted separately)
+*.db
+*.db-wal
+*.db-shm
+
+__pycache__/
+*.pyc
+
+# Development runs (stand-in, never evidence)
+dev_runs/
+
+# Scored results (development results are never evidence; examination results go to the evidence bundle)
+results/
+
+# Connectivity-check records (copy the real one to the evidence folder)
+connectivity_runs/
+
+# Examination state and backups (evidence: copied to the evidence folder, never committed before publication)
+exam_state/
+dev_exam_state/
+backups/
+dev_backups/
+STOP
+validation_runs/
